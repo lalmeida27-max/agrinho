@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Sementes Agrícolas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculadora-container">
+        <h2>🌱 Calculadora de Sementes</h2>
+        <p>Selecione a cultura e digite a área para calcular o custo estimado.</p>
+
+        <div class="campo">
+            <label for="semente">Escolha a Cultura:</label>
+            <select id="semente">
+                <option value="soja">Soja (R$ 9,50 / kg)</option>
+                <option value="milho">Milho (R$ 15,00 / kg)</option>
+                <option value="trigo">Trigo (R$ 6,00 / kg)</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label for="area">Área do Plantio (Hectares):</label>
+            <input type="number" id="area" value="1" min="1">
+        </div>
+
+        <button id="btnCalcular">Calcular Custo</button>
+
+        <div id="resultado" class="resultado-box">
+            <h3>Resultado:</h3>
+            <p id="texto-preco">Preço estimado: R$ 0,00</p>
+            <div class="container-foto">
+                <img id="foto-semente" src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400" alt="Semente de Soja">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
